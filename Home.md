@@ -2,7 +2,7 @@ The latest configuration file for GlobeSurferIII/3+ support can be found at:
 https://gist.github.com/sbach/fd0fd52e50e7ef5fa13b
 
 
-Using OpenWRT 15.05 with some more tweaks, GlobeSurfer3 booted an initramfs image
+Using OpenWRT 15.05 with some more tweaks, GlobeSurferIII booted an initramfs image
 	
 	BusyBox v1.23.2 (2015-07-06 01:42:58 CEST) built-in shell (ash)
 	
